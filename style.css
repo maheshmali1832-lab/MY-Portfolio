@@ -616,6 +616,8 @@ i>p{
     align-items: end;
     padding: clamp(20px, 3vw, 36px);
     color: white;
+    background-size:cover;
+    background-image:No repeat;
     margin-bottom: 48px;
 }
 .banner h1{
